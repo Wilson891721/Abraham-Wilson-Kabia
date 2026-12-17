@@ -8,3 +8,9 @@ Programming Logic and Design Assignment 1-
 
 
 ## Benefits of the Solution 
+
+## Screenshot 
+
+###  Pseudocode Screenshot 
+
+
